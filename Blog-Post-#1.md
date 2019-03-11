@@ -1,5 +1,5 @@
 **Project name:**  
-
+VR Commander
 
 **Team members:**  
 Zi Long Pan  
@@ -19,4 +19,5 @@ Spatial audio (+1): Units will make noises when fighting and dying
 **Creative efforts:**  
 We plan to spend our efforts on RTS gameplay, which involves unit selection, movement, and combat. If we have time, maybe have special units (summon a general) or god-like abilities (lightning storm).  
 
-**Screenshots:**
+**Screenshots:**  
+![](https://i.imgur.com/R4JbTzg.png)
