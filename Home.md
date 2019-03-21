@@ -1,5 +1,7 @@
 # Spherical Strongholds
 
+*Originally named VR Commander*
+
 **Credits**
 
 Timothy Bian  
